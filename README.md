@@ -23,9 +23,7 @@ The Object-Oriented Bank System is a C++ application designed to simulate basic 
 - File Handling
 - Data Structures
 
-## 📸 Screenshots
 
-Add your own application screenshots here.
 
 ## 🚀 Getting Started
 
