@@ -1,9 +1,7 @@
 
 # 🏦 Object Oriented Bank System (OOBS)
 
-\<p align="center">   \<b>A C++ Banking Management System using Object-Oriented Programming\</b> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C++-blue](https://img.shields.io/badge/Language-C++-blue)"/>   \<img src="[https://img.shields.io/badge/Concept-OOP-orange](https://img.shields.io/badge/Concept-OOP-orange)"/>   \<img src="[https://img.shields.io/badge/Platform-Windows-lightgrey](https://img.shields.io/badge/Platform-Windows-lightgrey)"/> \</p>
 
 ## 📌 About the Project
 
